@@ -1,0 +1,379 @@
+<!-- FILE: README.md -->
+# Alba Linares - Sitio web (Código fuente)
+
+Este repositorio contiene una web estática multipágina lista para subir a GitHub Pages.
+
+**Estructura de archivos:**
+```
+/ (root)
+  index.html
+  results.html
+  gallery.html
+  upcoming.html
+  contact.html
+  assets/
+    css/styles.css
+    js/main.js
+    img/ (pon aquí tus fotos: portada, gallery, etc.)
+```
+
+---
+
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alba Linares — Triatleta</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Alba Linares</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="results.html">Resultados</a>
+        <a href="gallery.html">Galería</a>
+        <a href="upcoming.html">Próximas</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Alba Linares</h1>
+          <p class="tagline">Me llamo Alba, soy atleta y triatleta — me encanta disfrutar sufriendo. Cada carrera es un reto personal.</p>
+          <p class="cta">
+            <a class="btn" href="results.html">Ver resultados</a>
+            <a class="btn outline" href="contact.html">Contacta</a>
+          </p>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/img/cover.jpg" alt="Alba corriendo (foto de portada)">
+        </div>
+      </div>
+    </section>
+
+    <section class="about container">
+      <h2>Sobre mí</h2>
+      <p>Soy triatleta de distancia sprint y olímpica. Entreno con constancia, compito con pasión y siempre busco mejorar mi marca personal.</p>
+      <ul class="quick-stats">
+        <li><strong>Categoría:</strong> Élite</li>
+        <li><strong>Peso:</strong> 50 kg</li>
+        <li><strong>Altura:</strong> 161 cm</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Alba Linares — Triatleta</small>
+      <nav class="footer-nav">
+        <a href="https://instagram.com/albals04" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+<!-- FILE: results.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resultados — Alba Linares</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Alba Linares</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="results.html">Resultados</a>
+        <a href="gallery.html">Galería</a>
+        <a href="upcoming.html">Próximas</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main class="container page-results">
+    <h1>Resultados</h1>
+    <p>Tabla con tus competiciones — reemplaza estos datos por los tuyos.</p>
+
+    <table class="results-table">
+      <thead>
+        <tr>
+          <th>Fecha</th>
+          <th>Prueba</th>
+          <th>Distancia</th>
+          <th>Tiempo</th>
+          <th>Posición</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>23 ago 2025</td>
+          <td>Triatlón Sprint Local</td>
+          <td>Sprint</td>
+          <td>01:12:34</td>
+          <td>5ª</td>
+        </tr>
+        <tr>
+          <td>13 sep 2025</td>
+          <td>Campeonato de España (Águilas)</td>
+          <td>Sprint (Élite)</td>
+          <td>01:15:20</td>
+          <td>12ª</td>
+        </tr>
+        <!-- Añade más filas aquí -->
+      </tbody>
+    </table>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Alba Linares — Triatleta</small>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+<!-- FILE: gallery.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Galería — Alba Linares</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Alba Linares</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="results.html">Resultados</a>
+        <a href="gallery.html">Galería</a>
+        <a href="upcoming.html">Próximas</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main class="container page-gallery">
+    <h1>Galería</h1>
+    <p>Haz clic en una imagen para verla en grande. Sustituye las imágenes de la carpeta <code>assets/img/</code>.</p>
+    <div class="gallery-grid">
+      <a href="assets/img/photo1.jpg" target="_blank"><img src="assets/img/photo1_thumb.jpg" alt="Foto 1"></a>
+      <a href="assets/img/photo2.jpg" target="_blank"><img src="assets/img/photo2_thumb.jpg" alt="Foto 2"></a>
+      <a href="assets/img/photo3.jpg" target="_blank"><img src="assets/img/photo3_thumb.jpg" alt="Foto 3"></a>
+      <a href="assets/img/photo4.jpg" target="_blank"><img src="assets/img/photo4_thumb.jpg" alt="Foto 4"></a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Alba Linares — Triatleta</small>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+<!-- FILE: upcoming.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Próximas competiciones — Alba Linares</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Alba Linares</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="results.html">Resultados</a>
+        <a href="gallery.html">Galería</a>
+        <a href="upcoming.html">Próximas</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main class="container page-upcoming">
+    <h1>Próximas competiciones</h1>
+    <ul class="upcoming-list">
+      <li><strong>15 Nov 2025</strong> — Triatlón Ciudad (Sprint)</li>
+      <li><strong>06 Dic 2025</strong> — Triatlón Invernal (Olímpico)</li>
+      <!-- Añade tus fechas reales aquí -->
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Alba Linares — Triatleta</small>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+<!-- FILE: contact.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contacto — Alba Linares</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Alba Linares</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="results.html">Resultados</a>
+        <a href="gallery.html">Galería</a>
+        <a href="upcoming.html">Próximas</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main class="container page-contact">
+    <h1>Contacto</h1>
+    <p>¿Quieres ponerte en contacto conmigo? Sígueme en Instagram o escríbeme por correo.</p>
+    <ul class="contact-list">
+      <li>Instagram: <a href="https://instagram.com/albals04" target="_blank">@albals04</a></li>
+      <li>Email: <a href="mailto:alba@example.com">alba@example.com</a> (reemplaza por tu correo)</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Alba Linares — Triatleta</small>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+<!-- FILE: assets/css/styles.css -->
+:root{
+  --pink:#ff2d85; /* rosa fucsia */
+  --blue:#0b66ff; /* azul */
+  --white:#ffffff;
+  --muted:#666;
+  --max-width:1100px;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Helvetica Neue', Arial;padding:0;margin:0;color:#111;background:var(--white)}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+.site-header{background:linear-gradient(90deg,var(--pink),var(--blue));color:var(--white);}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;padding:0.8rem 1rem}
+.brand{font-weight:700;color:var(--white);text-decoration:none;font-size:1.1rem}
+.main-nav a{margin-left:1rem;color:rgba(255,255,255,0.95);text-decoration:none}
+.nav-toggle{display:none;background:transparent;border:0;color:var(--white);font-size:1.2rem}
+.hero{padding:2.5rem 0}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero-text h1{font-size:2.2rem;margin:0 0 .4rem}
+.tagline{color:var(--muted);margin:0 0 1rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:10px;background:var(--pink);color:var(--white);text-decoration:none;margin-right:.5rem}
+.btn.outline{background:transparent;border:2px solid var(--pink);color:var(--pink)}
+.hero-photo img{width:260px;height:260px;object-fit:cover;border-radius:16px;box-shadow:0 6px 18px rgba(11,102,255,0.12)}
+.about{padding:1.5rem 0}
+.quick-stats{display:flex;gap:1.5rem;list-style:none;padding:0;margin:.5rem 0 0}
+.quick-stats li{background:#f8f8fb;padding:.6rem .8rem;border-radius:10px}
+.page-results, .page-gallery, .page-upcoming, .page-contact{padding:2rem 0}
+.results-table{width:100%;border-collapse:collapse;margin-top:1rem}
+.results-table th, .results-table td{padding:.8rem;border:1px solid #eee;text-align:left}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.gallery-grid img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+.upcoming-list{list-style:none;padding:0}
+.upcoming-list li{padding:.6rem 0;border-bottom:1px dashed #eee}
+.site-footer{border-top:1px solid #eee;padding:1rem 0;margin-top:2rem}
+.footer-nav a{margin-left:1rem;color:var(--muted);text-decoration:none}
+
+/* Responsive */
+@media (max-width:800px){
+  .hero-inner{flex-direction:column;text-align:center}
+  .hero-photo img{width:200px;height:200px}
+  .main-nav{display:none}
+  .nav-toggle{display:block}
+}
+
+/* Small helper */
+.page-results .results-table tbody tr:hover{background:#fff6fb}
+
+
+<!-- FILE: assets/js/main.js -->
+// JS mínimo para menú móvil
+(function(){
+  const btn=document.querySelector('.nav-toggle');
+  const nav=document.querySelector('.main-nav');
+  if(!btn||!nav) return;
+  btn.addEventListener('click',()=>{
+    const shown = nav.style.display==='flex';
+    nav.style.display = shown ? 'none' : 'flex';
+    nav.style.flexDirection = 'column';
+    nav.style.gap = '8px';
+  });
+})();
+
+
+<!-- FILE: assets/img/README.md -->
+Coloca aquí tus imágenes con estos nombres (o actualiza las rutas en los HTML):
+- cover.jpg (foto portada)
+- photo1.jpg, photo1_thumb.jpg
+- photo2.jpg, photo2_thumb.jpg
+- photo3.jpg, photo3_thumb.jpg
+- photo4.jpg, photo4_thumb.jpg
+
+
+<!-- FILE: DEPLOY.md -->
+# Cómo publicar en GitHub Pages (rápido)
+
+1. Crea una cuenta en https://github.com si no la tienes.
+2. Crea un nuevo repositorio. Nombre recomendado: `albalinares.github.io` (si lo llamas exactamente así, GitHub publicará en https://albalinares.github.io). Si usas otro nombre, podrás activar GitHub Pages desde la sección Settings > Pages.
+3. Sube todos los archivos (puedes arrastrar y soltar en la interfaz web) o usa Git desde tu PC:
+
+```bash
+git init
+git add .
+git commit -m "Primer deploy"
+git branch -M main
+git remote add origin https://github.com/tuusuario/tu-repo.git
+git push -u origin main
+```
+
+4. Ve a Settings > Pages y elige la rama `main` (o `gh-pages`) y carpeta `/ (root)`. Pulsa guardar.
+5. Espera unos minutos y tu web estará disponible.
+
+
+<!-- FILE: NOTES.txt -->
+- Reemplaza `alba@example.com` por tu correo real en contact.html.
+- Sustituye las imágenes de `assets/img/` por tus fotos reales.
+- Para añadir o editar resultados, edita `results.html` (la tabla) o conviértelo en JSON si prefieres generar la tabla dinámicamente.
+- Si quieres que añada soporte para fichas dinámicas (por ejemplo, JSON con resultados) dímelo y genero el script.
